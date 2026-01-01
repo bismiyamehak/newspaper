@@ -1,0 +1,90 @@
+*{
+    margin: 2px;
+
+}
+.header{
+    background-color:black;
+    padding: 20px;
+    color: white;
+}
+.left{
+    background-color: antiquewhite;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 50px;
+}
+.main{
+  display: flex;
+  flex: 1;
+  /* flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 50px; */
+  
+
+}
+.maincontent{
+   
+     flex-grow: 3;
+    flex-shrink: 3;
+    
+
+}
+.rightbar{
+    background-color:antiquewhite;
+     flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 50px;
+}
+.footer{
+    background-color:black;
+    padding: 20px;
+}
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    /* border:solid;
+    border-color: chocolate; */
+}
+.a{
+     display: flex;
+    /* width: 30px; */
+     flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 50px;
+   
+
+
+}
+.b{
+    /* width: 30px;  */
+     flex-grow: 1;
+    flex-shrink: 1;
+    /* flex-basis: 50px; */
+    display: flex;
+}
+.c{
+     /* width: 30px; */
+      flex-grow: 1;
+    flex-shrink: 1;
+    /* flex-basis: 50px; */
+     display: flex;
+}
+.d{
+     /* width: 30px; */
+      flex-grow: 1;
+    flex-shrink: 1;
+    /* flex-basis: 50px; */
+     display: flex;
+}
+.e{
+     /* width: 30px; */
+      flex-grow: 1;
+    flex-shrink: 1;
+    /* flex-basis: 50px; */
+     display: flex;
+}
+.xyz{
+    display: flex;
+}
